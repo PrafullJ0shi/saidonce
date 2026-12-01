@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>saidonce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Gabarito:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <h1>saidonce</h1>
+    <p class="lead">A Gno realm where each address may post one public line, at most 256 bytes. There is no fee. This page is a simulator of the same rules and does not send a transaction on Onyx.</p>
+    <p id="status">Loading…</p>
+
+    <label for="text">Your line (this simulator treats you as a demo address)</label>
+    <textarea id="text" maxlength="256">Opening the tavern at dusk.</textarea>
+    <div class="row">
+      <button type="button" id="set">Set line</button>
+      <button type="button" class="secondary" id="clear">Clear line</button>
+      <button type="button" class="secondary" id="reset">Reset sample</button>
+    </div>
+
+    <h2>The board</h2>
+    <div id="board"></div>
+    <hr>
+    <h2>On-chain use</h2>
+    <p>The realm source is in <code>realm/saidonce.gno</code>. Official judging wants a live deploy on Onyx testnet (chain id <code>onyx-1</code>). Test ugnot comes from <a href="https://faucet.gno.land">faucet.gno.land</a> (pick Onyx). That is a browser step. A live path such as <code>gno.land/r/&lt;g1-address&gt;/saidonce</code> will be recorded here after a free faucet claim and an <code>addpkg</code>. Do not spend personal funds, and do not deploy to mainnet.</p>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

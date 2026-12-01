@@ -1,0 +1,12 @@
+Gnome Tavern / Gno.land
+  DoraHacks: https://dorahacks.io/hackathon/gnome-tavern
+  Onyx testnet: chain id onyx-1, RPC https://rpc.onyx.testnets.gno.land:443
+  gnoweb: https://onyx.testnets.gno.land/
+  Faucet: https://faucet.gno.land (pick Onyx)
+  Toolchain: gno v1.8.0
+  Getting started: https://github.com/gnolang/gno/blob/v1.8.0/docs/builders/getting-started.md
+
+The official binary may report GNOROOT=/__w/gno/gno. For `gno test`, point
+GNOROOT at a v1.8.0 checkout (stdlib and examples), for example:
+  git clone --depth 1 --branch v1.8.0 https://github.com/gnolang/gno.git "$HOME/.gno/src"
+  export GNOROOT="$HOME/.gno/src"

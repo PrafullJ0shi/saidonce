@@ -1,0 +1,12 @@
+{
+  "network": "Onyx testnet",
+  "chainId": "onyx-1",
+  "realm": null,
+  "note": "The sample line below is a fixture for the simulator. It is not an Onyx transaction.",
+  "lines": [
+    {
+      "author": "g1sampleaddress0000000000000000000000abc",
+      "text": "Opening the tavern at dusk."
+    }
+  ]
+}
