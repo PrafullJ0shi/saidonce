@@ -1,0 +1,11 @@
+{
+  "name": "saidonce",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Gno realm where each address may post one public line. No fee.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test tests/board.test.js"
+  }
+}

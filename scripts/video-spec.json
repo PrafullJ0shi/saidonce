@@ -1,0 +1,38 @@
+{
+  "accent": "#2C3A2E",
+  "display": "Gabarito",
+  "text": "Atkinson Hyperlegible",
+  "mono": "IBM Plex Mono",
+  "foot": "saidonce  \u00b7  Gno realm  \u00b7  Onyx testnet",
+  "slides": [
+    {
+      "title": "saidonce",
+      "body": "A Gno realm where each address may post one public line, at most 256 bytes. There is no fee. Official judging wants this running on the Gno.land Onyx testnet.",
+      "seconds": 7
+    },
+    {
+      "title": "The realm",
+      "body": "SetLine and ClearLine are crossing functions. The author is cur.Previous().Address(). Render returns Markdown for gnoweb.",
+      "seconds": 7
+    },
+    {
+      "title": "Tests",
+      "body": "gno test, with the v1.8.0 toolchain, covers set, update, clear and the empty board. The page uses the same rules in JavaScript.",
+      "cmd": "cd realm && gno test . && npm test",
+      "output": "gno test   1 passed   0 failed\nnode --test   3 passed   0 failed",
+      "seconds": 7
+    },
+    {
+      "title": "The demo page",
+      "body": "The public page is a simulator. The sample line is a fixture. It does not send a transaction on Onyx.",
+      "image": "/workspace/hackathons/saidonce/docs/assets/demo.png",
+      "seconds": 8,
+      "max_h": 620
+    },
+    {
+      "title": "What is still off-chain",
+      "body": "A live Onyx deploy needs test ugnot from faucet.gno.land (pick Onyx). That is a browser step. Do not spend personal funds, and do not deploy to mainnet.",
+      "seconds": 7
+    }
+  ]
+}
